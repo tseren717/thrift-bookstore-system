@@ -1,0 +1,22 @@
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.metadata/
+
+# H2 database files
+data/*.db
+data/*.lock.db
+data/*.trace.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled
+*.class

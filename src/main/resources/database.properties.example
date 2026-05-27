@@ -1,0 +1,10 @@
+# Toggle storage backend: DB or MEM
+app.persistence.mode=DB
+
+# H2 embedded database configuration
+# For Eclipse/Maven demo this file can be copied to database.properties
+# and adjusted if needed.
+db.driver=org.h2.Driver
+db.url=jdbc:h2:./data/bookstoredb
+db.user=sa
+db.password=
